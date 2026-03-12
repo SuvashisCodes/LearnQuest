@@ -1,0 +1,31 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python
+learning-engine/__pycache__/
+learning-engine/app/__pycache__/
+learning-engine/app/routes/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+learning-engine/.env
+
+# Java
+backend/target/
+*.class
+*.jar
+
+# Environment files
+.env
+*.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
